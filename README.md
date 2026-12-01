@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0066-plus-one) |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
 | [2235-add-two-integers](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,4 +66,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
