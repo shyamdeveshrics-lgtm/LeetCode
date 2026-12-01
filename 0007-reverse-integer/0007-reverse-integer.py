@@ -4,7 +4,6 @@ class Solution:
             sign = -1
         else:
             sign = 1
-
         x = abs(x)
         rev = 0
 
