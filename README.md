@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
@@ -89,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
