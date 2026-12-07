@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+| [0915-partition-array-into-disjoint-intervals](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0915-partition-array-into-disjoint-intervals) |
 ## Hash Table
 |  |
 | ------- |
