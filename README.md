@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 | [2235-add-two-integers](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/2235-add-two-integers) |
 ## Array
 |  |
@@ -23,12 +24,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0915-partition-array-into-disjoint-intervals) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -39,10 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0029-divide-two-integers) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
