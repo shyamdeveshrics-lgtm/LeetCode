@@ -38,12 +38,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
+| [2785-sort-vowels-in-a-string](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
+| [2785-sort-vowels-in-a-string](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Bit Manipulation
 |  |
 | ------- |
