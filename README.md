@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
+| [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0915-partition-array-into-disjoint-intervals) |
 ## Hash Table
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
