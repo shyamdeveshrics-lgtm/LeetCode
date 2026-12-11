@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0162-find-peak-element](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 ## Divide and Conquer
