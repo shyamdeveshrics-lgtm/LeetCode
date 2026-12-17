@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0704-binary-search) |
 | [0915-partition-array-into-disjoint-intervals](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0915-partition-array-into-disjoint-intervals) |
 ## Hash Table
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0268-missing-number) |
+| [0561-array-partition](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0561-array-partition) |
 | [2785-sort-vowels-in-a-string](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
 ## Bit Manipulation
 |  |
@@ -122,4 +124,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0155-min-stack) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/shyamdeveshrics-lgtm/LeetCode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
